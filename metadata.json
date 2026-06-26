@@ -1,0 +1,6 @@
+{
+  "name": "UNO: No Mercy",
+  "description": "The ultimate high-stakes, brutal card game where friendships end. Featuring Mercy Rule, stacking draws, No Mercy cards, custom themes, and AI matchmaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
